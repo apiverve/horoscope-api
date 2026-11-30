@@ -1,6 +1,6 @@
 # [Horoscope API](https://apiverve.com/marketplace/horoscope?utm_source&#x3D;github&amp;utm_medium&#x3D;referral&amp;utm_content&#x3D;readme)
 
-Horoscope fetches daily horoscope readings and sign details for any of the twelve zodiac signs. Pass a sign name to receive today&#x27;s forecast text; paid tiers add birthdate lookups, mood, lucky numbers, sign compatibility, and sign facts like the ruling planet, opposite sign, brightest star and days until the sign&#x27;s season.
+Horoscope fetches daily horoscope readings and sign details for any of the twelve zodiac signs. Pass a sign name to receive today&#x27;s forecast text; paid tiers add birthdate lookups, mood, lucky numbers, sign compatibility, and sign facts like the ruling planet, opposite sign, brightest star and days until the sign&#x27;s season. For entertainment purposes only.
 
 The Horoscope API provides a simple, reliable way to integrate horoscope functionality into your applications. Built for developers who need production-ready horoscope capabilities without the complexity of building from scratch.
 
