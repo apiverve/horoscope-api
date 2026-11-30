@@ -1,10 +1,10 @@
 [project]
 name = "apiverve-horoscope"
-version = "1.2.6"
+version = "1.2.7"
 authors = [
   { name="APIVerve", email="hello@apiverve.com" },
 ]
-description = "Horoscope fetches daily horoscope readings and sign details for any of the twelve zodiac signs. Pass a sign name to receive today's forecast text; paid tiers add birthdate lookups, mood, lucky numbers, sign compatibility, and sign facts like the ruling planet, opposite sign, brightest star and days until the sign's season."
+description = "Horoscope fetches daily horoscope readings and sign details for any of the twelve zodiac signs. Pass a sign name to receive today's forecast text; paid tiers add birthdate lookups, mood, lucky numbers, sign compatibility, and sign facts like the ruling planet, opposite sign, brightest star and days until the sign's season. For entertainment purposes only."
 keywords = ["astrology api", "horoscope api", "zodiac api", "horoscope api json", "zodiac sign mood json"]
 readme = "README.md"
 requires-python = ">=3.9"
