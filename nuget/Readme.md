@@ -1,7 +1,7 @@
 Horoscope API
 ============
 
-Horoscope fetches daily horoscope readings and sign details for any of the twelve zodiac signs. Pass a sign name to receive today's forecast text; paid tiers add birthdate lookups, mood, lucky numbers, sign compatibility, and sign facts like the ruling planet, opposite sign, brightest star and days until the sign's season.
+Horoscope fetches daily horoscope readings and sign details for any of the twelve zodiac signs. Pass a sign name to receive today's forecast text; paid tiers add birthdate lookups, mood, lucky numbers, sign compatibility, and sign facts like the ruling planet, opposite sign, brightest star and days until the sign's season. For entertainment purposes only.
 
 
 [![NuGet version](https://img.shields.io/nuget/v/APIVerve.API.Horoscope.svg)](https://www.nuget.org/packages/APIVerve.API.Horoscope)
